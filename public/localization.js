@@ -30,7 +30,7 @@ const LOCALIZATION = {
       contactUsHero: "Ota yhteyttä →",
       tiresAndWheels: "Renkaat ja Vanteet →",
       heroHyvitysAlt:
-        "Jopa 100 € hyvitys Goodyear-talvirenkaista - Rengasliike Lappeenranta",
+        "Hyvää joulua ja onnellista uutta vuotta - Rengasliike Lappeenranta",
       professionalService: "Ammattitaitoinen palvelu",
       whyChooseUs: "Miksi valita Rengasliike Lappeenranta?",
       wideSelection: "Laaja valikoima",
@@ -221,7 +221,7 @@ const LOCALIZATION = {
       contactUsHero: "Contact us →",
       tiresAndWheels: "Tires and Wheels →",
       heroHyvitysAlt:
-        "Up to €100 rebate on Goodyear winter tires - Rengasliike Lappeenranta",
+        "Merry Christmas and a Happy New Year - Rengasliike Lappeenranta",
       professionalService: "Professional Service",
       whyChooseUs: "Why Choose Rengasliike Lappeenranta?",
       wideSelection: "Wide Selection",
